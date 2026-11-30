@@ -1,0 +1,7 @@
+{
+ "title": "", "author": "", "language": "pt-BR", "brand": "brand.json", "manuscript": "manuscript.md", "outputs": ["html", "epub", "docx", "pdf", "audiobook", "podcast"],
+ "editorial": {"goal": "", "audience": "", "sources": [], "chapter_count": null},
+ "podcast": {"format": "two-host conversation", "duration_minutes": 12, "episodes": 1, "hosts": ["Host A", "Host B"]},
+ "providers": {"text": "host", "image": "manual", "three_d": "local", "audio": "local", "audio_model": "", "api_key_env": "GEMINI_API_KEY", "voice_map": {}, "allow_external_upload": false, "allow_paid": false, "budget_limit": 0},
+ "rights": {"commercial_use": false, "voice_consent": false}
+}

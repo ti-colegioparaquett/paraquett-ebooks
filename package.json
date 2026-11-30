@@ -1,0 +1,29 @@
+{
+  "name": "paraquett-ebooks",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174",
+    "build": "vite build",
+    "test": "playwright test",
+    "audio:setup": "python3 -m venv .tools/e2a-cli && .tools/e2a-cli/bin/pip install ebook2audiobook"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ti-colegioparaquett/paraquett-ebooks.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ti-colegioparaquett/paraquett-ebooks/issues"
+  },
+  "homepage": "https://github.com/ti-colegioparaquett/paraquett-ebooks#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "vite": "^8.4.0"
+  },
+  "private": true
+}

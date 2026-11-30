@@ -1,0 +1,2 @@
+# Identidade editorial proposta
+Ferramenta em modo Operate; leitura em modo Read. Identidade provisória e editável, sem alegar representar manual oficial do colégio. Verde #174a42, papel #faf8f2, terracota #b44b32. Tipografia editorial Georgia e interface sans-serif do sistema. Navegação lateral, formulários agrupados, prévia de página persistente. Movimento 240ms, respeita reduced-motion. Som opcional, sem autoplay. Logo tipográfico provisório.

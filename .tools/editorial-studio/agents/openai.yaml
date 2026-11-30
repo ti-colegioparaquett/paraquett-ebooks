@@ -1,0 +1,4 @@
+interface:
+  display_name: "Editorial Studio"
+  short_description: "Create branded ebooks, audiobooks and podcasts"
+  default_prompt: "Use $editorial-studio to create a branded multimedia publication."

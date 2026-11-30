@@ -1,0 +1,13 @@
+{
+  "name": "", "audience": "", "language": "pt-BR",
+  "voice": {"tone": [], "preferred_words": [], "avoid": []},
+  "logos": {"primary": "", "dark": "", "light": "", "clear_space": "", "minimum_size": ""},
+  "colors": {"primary": "#242424", "secondary": "#666666", "accent": "#6955A5", "background": "#FFFFFF", "text": "#242424"},
+  "typography": {"heading": "serif", "body": "sans-serif", "font_files": [], "scale": [], "line_height": 1.55},
+  "layout": {"style": "editorial", "grid": "", "margins": "", "density": ""},
+  "art": {"photography": "", "illustration": "", "collage": "", "iconography": "", "references": [], "negative_constraints": []},
+  "three_d": {"enabled": false, "materials": [], "lighting": "", "camera": "", "textures": [], "formats": ["glb", "png"]},
+  "motion": {"enabled": false, "style": "", "duration_ms": 300, "easing": "ease-out", "effects": [], "reduced_motion": true},
+  "audio": {"narration_style": "", "pronunciation": {}, "music": "", "sound_effects": "", "hosts": []},
+  "assets": [], "licenses": [], "accessibility": {"contrast": "WCAG AA", "alt_text": true}, "prohibited": []
+}
