@@ -100,3 +100,51 @@ A coluna **Saúde** marca com **SIM** os itens que exigem validação humana de 
 - **#45 (p. 19):** UBS e CAPSi como porta de atendimento em saúde mental.
 
 Revisor sugerido: pediatra e/ou psicólogo da infância e adolescência. A validação deve ser registrada (nome, função e data) por quem fizer a revisão. Este registro não traz nomes nem credenciais.
+
+## Páginas novas
+
+Afirmações das 9 páginas novas da edição de 30 páginas (`editorial/manuscrito-30.md`). Mesmos tipos e status da tabela acima. A coluna **Pág.** usa a numeração da edição de 30 páginas. Nenhuma fonte foi acrescentada, e as páginas novas não trazem estatísticas, nomes, depoimentos nem citações atribuídas. Onde a página nova repete uma afirmação do original, a observação indica o item correspondente, e a validação do item original vale para as duas.
+
+| # | Pág. | Trecho | Tipo | Fonte citada | Status | Saúde | Observação |
+|---|---|---|---|---|---|---|---|
+| N1.1 | 12 | Roteiros de frases para a volta da escola, a hora de largar o celular, o filho irritado e a conversa tarde da noite | recomendação | — | ok | | Amplia a tabela da p. 10. O aviso de 10 minutos repete o #37. |
+| N1.2 | 12 | “Estou aqui se quiser falar.” Depois, dê espaço. | recomendação | — | sem fonte | | Baixo risco. Quando há sinais de alerta, “dar espaço” não deve virar esperar; o guia remete ao capítulo 08 em outras páginas. |
+| N2.1 | 13 | “Toda família discute de vez em quando.” | fato | — | sem fonte | | Generalização de acolhimento, como o #2. |
+| N2.2 | 13 | Fazer pausa, retomar em outro momento, reconhecer o próprio exagero; evitar ironia, comparações e brigas antigas | recomendação | — | ok | | Segue o #15 e o #16. |
+| N3.1 | 17 | Banco de atividades por tempo disponível (10 minutos, 1 hora, fim de semana) e de custo zero ou baixo | recomendação | — | ok | | Reorganiza as dicas 1–13 e o plano de 7 dias. Bicicleta e passeios: avaliar se cabe uma nota de segurança, como no #27. |
+| N4.1 | 20 | Modelo de combinado com consequência decidida antes e revisão “daqui a um mês” | recomendação | — | ok | | Repete o #37. O modelo não traz limite de horas; nenhum número entra até a validação do #31 e do #36. |
+| N4.2 | 20 | “Dois ou três cumpridos valem mais do que uma lista longa.” | opinião | — | sem fonte | | Baixo risco. |
+| N5.1 | 21 | “Combinado quebrado faz parte do aprendizado.” | opinião | — | ok | | |
+| N5.2 | 21 | Lembrar com calma e sem plateia; aplicar consequência proporcional, com prazo para acabar, decidida antes; não acrescentar nada na hora da raiva | recomendação (disciplina) | — | precisa validação profissional | **SIM** | Orientação de manejo de comportamento. Revisão por psicólogo da infância e adolescência. |
+| N5.3 | 21 | Quando o adulto falha, reconhecer na frente de todos | recomendação | — | ok | | Segue o #15. |
+| N6.1 | 22 | Celulares fora do quarto, carregando na sala | recomendação (sono) | — | precisa validação profissional | **SIM** | Repete o #34. |
+| N6.2 | 22 | Horário combinado para desligar as telas antes de dormir (remete à p. 19, que diz “1 hora antes”) | recomendação (sono) | — | precisa validação profissional | **SIM** | Ligado ao #35. A página nova não repete o número de propósito; se o intervalo for validado, pode ser incluído. |
+| N6.3 | 22 | Fim do dia mais calmo: banho, leitura, música baixa, desenho ou conversa | recomendação (sono) | — | precisa validação profissional | **SIM** | Sugere, sem dizer, que atividades calmas ajudam o sono. |
+| N6.4 | 22 | “A hora de dormir costuma ser quando eles mais se abrem.” | fato | — | sem fonte | | Repete o #19. |
+| N6.5 | 22 | “Adaptem os horários à idade do seu filho e, se tiverem dúvidas, conversem com o pediatra.” | recomendação | — | ok | | Ressalva de cautela. Manter. |
+| N6.6 | 22 | Checklist da noite (celulares fora do quarto, telas desligadas no horário, momento calmo, boa-noite sem pressa) | recomendação (sono) | — | precisa validação profissional | **SIM** | Resume N6.1 a N6.3. |
+| N6.7 | 22 | “Se ele vira a noite no celular ou dorme o dia todo, volte à tabela da página 6.” | recomendação (triagem) | — | precisa validação profissional | **SIM** | Repete o critério do #11 (linha “Sono”). |
+| N7.1 | 23 | Confiança se constrói “com conversa, e não com vigilância escondida” | recomendação (segurança) | — | precisa validação profissional | **SIM** | Posição sobre monitoramento. Há situações de risco em que um profissional pode orientar outra conduta. |
+| N7.2 | 23 | Perguntar com curiosidade com quem ele conversa e quem segue | recomendação | — | ok | | Segue o #16. |
+| N7.3 | 23 | Configurar juntos controle parental, privacidade das contas e quem pode mandar mensagem | recomendação | — | conferir referência | | Conferir se as ferramentas citadas na p. 19 (#38) oferecem esses ajustes na data da publicação. |
+| N7.4 | 23 | Acordo de confiança: “Você não vai perder o celular por isso.” | recomendação (segurança) | — | precisa validação profissional | **SIM** | A família assume um compromisso. Validar se a orientação é adequada e se precisa de ressalva. |
+| N7.5 | 23 | Sinais de que algo não vai bem on-line: esconde a tela ou se assusta com mensagens; recebe presentes, créditos ou pedidos de segredo de desconhecidos; tem medo de abrir o celular ou de ir à escola | fato / recomendação (triagem) | — | precisa validação profissional | **SIM, prioridade alta** | Lista nova de sinais de risco (aliciamento, chantagem, bullying). Validar com profissional ou com a orientação da escola. |
+| N7.6 | 23 | “Se houver sinais de ameaça ou chantagem pela internet, procure ajuda imediatamente: veja o capítulo 08.” | recomendação (crise) | — | precisa validação profissional | **SIM, prioridade máxima** | Repete o #42. O marcador “[validar…: o que a família deve fazer na hora e onde denunciar]” fica no texto até haver orientação validada. |
+| N8.1 | 25 | “Hábitos levam semanas para mudar.” | fato | — | sem fonte | | Repete o #29. |
+| N8.2 | 25 | Revisar a semana, escolher dois ou três hábitos, quadro de quatro semanas, revisar combinados no fim do mês | recomendação | — | ok | | Sem prazo de resultado. Segue o #3, o #37 e o #39. |
+| N8.3 | 25 | “Se os sinais de alerta do capítulo 02 continuarem, não espere: veja o capítulo 08.” | recomendação (triagem) | — | precisa validação profissional | **SIM, prioridade alta** | Ligado ao #12 e ao #40. |
+| N9.1 | 28 | “A escola acompanha seu filho todos os dias.” | fato (institucional) | — | sem fonte | | Confirmar com o colégio a forma de acompanhamento. |
+| N9.2 | 28 | Quando procurar a escola; o que anotar antes; perguntas para levar; combinar o acompanhamento | recomendação | — | ok | | |
+| N9.3 | 28 | Contatos da escola: “[confirmar com a secretaria: canal de atendimento]” e “[confirmar com o colégio: setor responsável pelo acompanhamento do aluno]” | fato (contato) | — | conferir referência | | Marcadores. Preencher com dados fornecidos pelo colégio. Não inventar nomes, cargos nem contatos. |
+
+### Resumo das páginas novas
+
+| Status | Quantidade |
+|---|---|
+| ok | 10 |
+| sem fonte | 6 |
+| precisa validação profissional | 11 |
+| conferir referência | 2 |
+| **Total de afirmações novas** | **29** |
+
+**11 itens** exigem validação humana de saúde ou segurança (coluna Saúde = SIM): N5.2, N6.1, N6.2, N6.3, N6.6, N6.7, N7.1, N7.4, N7.5, N7.6 e N8.3. Prioridade máxima: N7.6. Prioridade alta: N7.5 e N8.3.
