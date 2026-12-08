@@ -1,5 +1,5 @@
 # Paraquett · Estúdio editorial
-Ferramenta local institucional do Colégio Paraquett. Identidade proposta editável; não substitui o manual oficial.
+Ferramenta local institucional do Colégio Paraquett. A identidade segue o site oficial do colégio (`paraquett-site`): tokens em `brand/tokens.json`, regras em `brand/sistema-de-design.md` e resumo em `DESIGN.md`. Cores e fontes continuam editáveis no estúdio. As fontes Baloo 2 e Montserrat são servidas localmente (`@fontsource`), sem Google Fonts. O logo padrão (`public/brand/m27-smiley.png`) vem da campanha Matrícula 2027 e aguarda confirmação do colégio como marca institucional.
 
 Execute `npm install` e `npm run dev`. O estúdio abre em http://127.0.0.1:5174 (porta fixa em `package.json`). Abra `/?studio=1#brand`.
 
