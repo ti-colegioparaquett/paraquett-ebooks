@@ -1,0 +1,52 @@
+{
+ "title": "Conversas Paraquett — Episódio 1: Meu filho só fica no quarto",
+ "author": "Colégio Paraquett",
+ "language": "pt-BR",
+ "brand": "../../brand/tokens.json",
+ "manuscript": "../manuscrito-21.md",
+ "outputs": [
+  "podcast"
+ ],
+ "editorial": {
+  "goal": "Episódio de conversa que apresenta as ideias centrais do guia a pais e responsáveis",
+  "audience": "Pais e responsáveis de crianças e adolescentes",
+  "sources": [
+   "editorial/manuscrito-21.md",
+   "editorial/registro-afirmacoes.md"
+  ],
+  "chapter_count": null
+ },
+ "podcast": {
+  "name": "Conversas Paraquett",
+  "format": "two-host conversation",
+  "duration_minutes": 12,
+  "episodes": 1,
+  "hosts": [
+   "Diretora",
+   "Convidado(a)"
+  ],
+  "sonic_identity": "Três notas suaves, timbre de piano, encerramento breve (indicação; não gerada)"
+ },
+ "providers": {
+  "text": "host",
+  "image": "manual",
+  "three_d": "local",
+  "audio": "local",
+  "audio_model": "macOS say",
+  "api_key_env": "GEMINI_API_KEY",
+  "voice_map": {
+   "Diretora": "Luciana",
+   "Convidado(a)": "Eddy (Português (Brasil))"
+  },
+  "allow_external_upload": false,
+  "allow_paid": false,
+  "budget_limit": 0,
+  "pronunciations": {
+   "Paraquett": "Paraquete"
+  }
+ },
+ "rights": {
+  "commercial_use": false,
+  "voice_consent": false
+ }
+}

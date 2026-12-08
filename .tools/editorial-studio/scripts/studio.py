@@ -32,15 +32,17 @@ def audio(a):
         d=pathlib.Path(tmp); files=[]
         for i,t in enumerate(turns):
             voice=voices.get(t['speaker']); raw=d/f'{i}.wav'; norm=d/f'n{i}.wav'
+            text=t['text']
+            for k,v in p.get('pronunciations',{}).items(): text=text.replace(k,v)  # respelling only for synthesis; transcript keeps the original
             if provider=='local':
-                textfile=d/f'{i}.txt'; textfile.write_text(t['text'],encoding='utf-8')
+                textfile=d/f'{i}.txt'; textfile.write_text(text,encoding='utf-8')
                 if shutil.which('say'):
                     raw=d/f'{i}.aiff'; run('say',*(['-v',voice] if voice else []),'-f',textfile,'-o',raw)
                 else:
                     require('espeak'); run('espeak','-v',voice or conf.get('language','en').lower(),'-f',textfile,'-w',raw)
             else:
                 if not voice: raise SystemExit('Set a voice for each speaker')
-                r=client.models.generate_content(model=model,contents=t['text'],config={'response_modalities':['AUDIO'],'speech_config':{'voice_config':{'prebuilt_voice_config':{'voice_name':voice}}}})
+                r=client.models.generate_content(model=model,contents=text,config={'response_modalities':['AUDIO'],'speech_config':{'voice_config':{'prebuilt_voice_config':{'voice_name':voice}}}})
                 part=next((x.inline_data for x in r.candidates[0].content.parts if x.inline_data),None)
                 if part is None: raise RuntimeError('No audio response')
                 mime=part.mime_type or ''; data=part.data
