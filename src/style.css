@@ -124,3 +124,9 @@ input[type=file]{font-size:12px}
   .tabs button{padding:8px 10px}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}button:active{transform:none}}
+/* Exportação EPUB/DOCX/PDF */
+.export-row{display:flex;flex-wrap:wrap;gap:10px}
+.export-row button{margin:0}
+button:disabled{opacity:.6;cursor:progress;transform:none}
+#export-status{min-height:1.6em;font-weight:600}
+#export-status.export-error{color:var(--brand-dark);background:var(--brand-tint);border-radius:var(--r-input,12px);padding:10px 14px}

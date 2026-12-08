@@ -3,7 +3,7 @@ Ferramenta local institucional do Colégio Paraquett. A identidade segue o site 
 
 Execute `npm install` e `npm run dev`. O estúdio abre em http://127.0.0.1:5174 (porta fixa em `package.json`). Abra `/?studio=1#brand`.
 
-Marca, cores, fontes, arte, movimento, som, texto, convidados e divulgação são editáveis. Projetos ficam no localStorage; exporte JSON para backup. Edições anteriores são guardadas ao criar outra. HTML independente, manuscrito, roteiro, texto de campanha e capa SVG podem ser baixados. PDF usa a impressão do navegador.
+Marca, cores, fontes, arte, movimento, som, texto, convidados e divulgação são editáveis. Projetos ficam no localStorage; exporte JSON para backup. Edições anteriores são guardadas ao criar outra. HTML independente, manuscrito Markdown, roteiro, texto de campanha e capa SVG podem ser baixados. EPUB, DOCX e PDF A5 são gerados localmente pela aba Edição interativa (`server/export.js`, pandoc + tectonic + rsvg-convert; relatório em `editorial/qa-exportacoes.md`).
 
 O PDF enviado está em `public/sources/`: 21 páginas extraídas, ainda sujeitas a revisão. A edição ampliada de 30 páginas, audiobook renderizado e episódio completo não estão produzidos. Voz do navegador é apenas prévia. A skill fornecida está em `.tools/editorial-studio`, com renderizador local de áudio via macOS say e FFmpeg. Sem integração com APIs pagas, sem upload externo e sem publicação automática.
 
