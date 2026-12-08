@@ -1,7 +1,7 @@
 {
   "name": "paraquett-ebooks",
   "version": "1.0.0",
-  "description": "",
+  "description": "Estúdio editorial local do Colégio Paraquett: identidade de marca, e-books, edição interativa, audiobook, podcast e divulgação.",
   "main": "index.js",
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5174",
@@ -14,7 +14,7 @@
     "url": "git+https://github.com/ti-colegioparaquett/paraquett-ebooks.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Colégio Paraquett",
   "license": "UNLICENSED",
   "type": "module",
   "bugs": {
