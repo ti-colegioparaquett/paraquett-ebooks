@@ -2,7 +2,7 @@ import {test,expect} from '@playwright/test';
 import {readFile,mkdir,writeFile,rm} from 'node:fs/promises';
 import path from 'node:path';
 import {randomUUID} from 'node:crypto';
-import {loadJobs} from '../server/audiobook.js';
+import {loadJobs,argsFor,envFor} from '../server/audiobook.js';
 
 const downloaded=async(page,buttonName)=>{const d=page.waitForEvent('download');await page.getByRole('button',{name:buttonName}).click();const download=await d;return {name:download.suggestedFilename(),text:await readFile(await download.path(),'utf8')};};
 
@@ -15,6 +15,16 @@ test('audiobook mostra o status do motor local',async({page})=>{
   expect(data.paidAPIs).toBe(false);
   await expect(page.locator('#audio-engine')).toContainText(`${data.freeGB} GB livres`);
   await expect(page.locator('#audio-engine')).toContainText(data.installed?'Lançador instalado':'Lançador não instalado');
+});
+
+test('audiobook usa Kokoro (nunca o XTTS padrão), sem telemetria nem downloads na geração',()=>{
+  const args=argsFor('/tmp/in.txt','/tmp/out','m4b');
+  expect(args[args.indexOf('--tts_engine')+1]).toBe('kokoro_tts');
+  expect(args).not.toContain('--voice');
+  expect(args[args.indexOf('--language')+1]).toBe('por');
+  const env=envFor({});
+  expect(env.DO_NOT_TRACK).toBe('1');
+  expect(env.HF_HUB_OFFLINE).toBe('1');
 });
 
 test('audiobook rejeita payload inválido sem iniciar geração',async({request})=>{

@@ -1,0 +1,26 @@
+{
+  "_nota": "Aplicadas somente no texto de síntese (cap-*.txt, narracao-completa.txt). Ordem importa: termos mais longos primeiro. Base: editorial/podcast/project.json (Paraquett→Paraquete).",
+  "substituicoes": [
+    ["cvv.org.br", "cê vê vê ponto órg ponto bê érre"],
+    ["sbp.com.br", "ésse bê pê ponto com ponto bê érre"],
+    ["gov.br/secom", "gov ponto bê érre, barra, Sécom"],
+    ["Google Family Link", "Gúgol Fémili Link"],
+    ["iPhone", "Aifone"],
+    ["Android", "Andróid"],
+    ["Paraquett", "Paraquete"],
+    ["youtubers", "iutúbers"],
+    ["bullying", "búlin"],
+    ["hobbies", "róbis"],
+    ["on-line", "onláine"],
+    ["Checklist", "Tchéquelist"],
+    ["checklist", "tchéquelist"],
+    ["pizza", "pítsa"],
+    ["CAPSi", "Cápsi"],
+    ["UBS", "u bê ésse"],
+    ["CVV", "cê vê vê"],
+    ["SUS", "Sus"],
+    ["SAMU", "Sâmu"],
+    ["188", "um, oito, oito"],
+    ["192", "um, nove, dois"]
+  ]
+}
