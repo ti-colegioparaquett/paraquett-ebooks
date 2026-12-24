@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5174",
     "build": "vite build",
+    "build:nuvem": "sh scripts/build-nuvem.sh",
     "test": "playwright test",
     "audio:setup": "python3 -m venv .tools/e2a-cli && .tools/e2a-cli/bin/pip install ebook2audiobook",
     "audio:kokoro": "sh scripts/audio-kokoro-prepare.sh"
