@@ -9,6 +9,9 @@ O PDF enviado está em `public/sources/`: 21 páginas extraídas, ainda sujeitas
 
 `npm run build` compila a aplicação. `npm test` usa Playwright e Chrome; o `playwright.config.js` inicia `npm run dev` em 5174 (ou reaproveita um servidor já aberto nessa porta).
 
+## Edição online (sem rodar nada no computador)
+`npm run build:nuvem` gera em `dist-nuvem/` uma versão estática do estúdio, publicada como página privada no Claude: https://claude.ai/artifact/F6vPofLYyCWj8vLGZTiTtr. Exige FFmpeg (converte o audiobook para MP3). O texto, a marca e as edições ficam no banco da página (`estudio/publicacao` e `edicoes/<id>`, ver `src/cloud.js`), não no localStorage nem no GitHub: para versionar, exporte o projeto ou peça ao Claude que traga o texto salvo para o repositório. Não gera EPUB, DOCX, PDF nem novos áudios; esses dependem do servidor local.
+
 ## ebook2audiobook local
 A aba Audiobook usa um serviço do Vite (`server/audiobook.js`) para executar o CLI sem shell, com idioma `por`, CPU, saída M4B/MP3/WAV e **motor Kokoro** (`--tts_engine kokoro_tts`). O lançador instalado nesta sessão é 26.11.25. Reinstale com `npm run audio:setup`.
 

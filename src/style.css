@@ -130,3 +130,7 @@ input[type=file]{font-size:12px}
 button:disabled{opacity:.6;cursor:progress;transform:none}
 #export-status{min-height:1.6em;font-weight:600}
 #export-status.export-error{color:var(--brand-dark);background:var(--brand-tint);border-radius:var(--r-input,12px);padding:10px 14px}
+/* Edição online */
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:10;width:max-content;max-width:calc(100% - 32px);background:var(--ink);color:#fff;font-weight:600;padding:12px 20px;border-radius:var(--r-sm);box-shadow:var(--shadow-card)}
+#toast[hidden]{display:none}
+audio{display:block;width:100%;margin:12px 0}
